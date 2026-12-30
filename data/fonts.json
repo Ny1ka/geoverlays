@@ -1,0 +1,310 @@
+[
+  {
+    "id": "geist",
+    "family": "Geist",
+    "category": "Clean",
+    "package": "@fontsource/geist",
+    "weight": 900
+  },
+  {
+    "id": "inter",
+    "family": "Inter",
+    "category": "Clean",
+    "package": "@fontsource/inter",
+    "weight": 900
+  },
+  {
+    "id": "montserrat",
+    "family": "Montserrat",
+    "category": "Clean",
+    "package": "@fontsource/montserrat",
+    "weight": 900
+  },
+  {
+    "id": "poppins",
+    "family": "Poppins",
+    "category": "Clean",
+    "package": "@fontsource/poppins",
+    "weight": 900
+  },
+  {
+    "id": "outfit",
+    "family": "Outfit",
+    "category": "Clean",
+    "package": "@fontsource/outfit",
+    "weight": 900
+  },
+  {
+    "id": "figtree",
+    "family": "Figtree",
+    "category": "Clean",
+    "package": "@fontsource/figtree",
+    "weight": 900
+  },
+  {
+    "id": "urbanist",
+    "family": "Urbanist",
+    "category": "Clean",
+    "package": "@fontsource/urbanist",
+    "weight": 900
+  },
+  {
+    "id": "lexend",
+    "family": "Lexend",
+    "category": "Clean",
+    "package": "@fontsource/lexend",
+    "weight": 900
+  },
+  {
+    "id": "rubik",
+    "family": "Rubik",
+    "category": "Clean",
+    "package": "@fontsource/rubik",
+    "weight": 900
+  },
+  {
+    "id": "sora",
+    "family": "Sora",
+    "category": "Clean",
+    "package": "@fontsource/sora",
+    "weight": 800
+  },
+  {
+    "id": "manrope",
+    "family": "Manrope",
+    "category": "Clean",
+    "package": "@fontsource/manrope",
+    "weight": 800
+  },
+  {
+    "id": "plus-jakarta-sans",
+    "family": "Plus Jakarta Sans",
+    "category": "Clean",
+    "package": "@fontsource/plus-jakarta-sans",
+    "weight": 800
+  },
+  {
+    "id": "dm-sans",
+    "family": "DM Sans",
+    "category": "Clean",
+    "package": "@fontsource/dm-sans",
+    "weight": 900
+  },
+  {
+    "id": "space-grotesk",
+    "family": "Space Grotesk",
+    "category": "Clean",
+    "package": "@fontsource/space-grotesk",
+    "weight": 700
+  },
+  {
+    "id": "nunito",
+    "family": "Nunito",
+    "category": "Rounded and fun",
+    "package": "@fontsource/nunito",
+    "weight": 900
+  },
+  {
+    "id": "fredoka",
+    "family": "Fredoka",
+    "category": "Rounded and fun",
+    "package": "@fontsource/fredoka",
+    "weight": 700
+  },
+  {
+    "id": "baloo-2",
+    "family": "Baloo 2",
+    "category": "Rounded and fun",
+    "package": "@fontsource/baloo-2",
+    "weight": 800
+  },
+  {
+    "id": "lilita-one",
+    "family": "Lilita One",
+    "category": "Rounded and fun",
+    "package": "@fontsource/lilita-one",
+    "weight": 400
+  },
+  {
+    "id": "titan-one",
+    "family": "Titan One",
+    "category": "Rounded and fun",
+    "package": "@fontsource/titan-one",
+    "weight": 400
+  },
+  {
+    "id": "luckiest-guy",
+    "family": "Luckiest Guy",
+    "category": "Rounded and fun",
+    "package": "@fontsource/luckiest-guy",
+    "weight": 400
+  },
+  {
+    "id": "bungee",
+    "family": "Bungee",
+    "category": "Rounded and fun",
+    "package": "@fontsource/bungee",
+    "weight": 400
+  },
+  {
+    "id": "barlow-condensed",
+    "family": "Barlow Condensed",
+    "category": "Bold and condensed",
+    "package": "@fontsource/barlow-condensed",
+    "weight": 900
+  },
+  {
+    "id": "saira-condensed",
+    "family": "Saira Condensed",
+    "category": "Bold and condensed",
+    "package": "@fontsource/saira-condensed",
+    "weight": 900
+  },
+  {
+    "id": "big-shoulders-display",
+    "family": "Big Shoulders Display",
+    "category": "Bold and condensed",
+    "package": "@fontsource/big-shoulders-display",
+    "weight": 900
+  },
+  {
+    "id": "oswald",
+    "family": "Oswald",
+    "category": "Bold and condensed",
+    "package": "@fontsource/oswald",
+    "weight": 700
+  },
+  {
+    "id": "bebas-neue",
+    "family": "Bebas Neue",
+    "category": "Bold and condensed",
+    "package": "@fontsource/bebas-neue",
+    "weight": 400
+  },
+  {
+    "id": "anton",
+    "family": "Anton",
+    "category": "Bold and condensed",
+    "package": "@fontsource/anton",
+    "weight": 400
+  },
+  {
+    "id": "archivo-black",
+    "family": "Archivo Black",
+    "category": "Bold and condensed",
+    "package": "@fontsource/archivo-black",
+    "weight": 400
+  },
+  {
+    "id": "teko",
+    "family": "Teko",
+    "category": "Bold and condensed",
+    "package": "@fontsource/teko",
+    "weight": 700
+  },
+  {
+    "id": "rajdhani",
+    "family": "Rajdhani",
+    "category": "Gaming",
+    "package": "@fontsource/rajdhani",
+    "weight": 700
+  },
+  {
+    "id": "chakra-petch",
+    "family": "Chakra Petch",
+    "category": "Gaming",
+    "package": "@fontsource/chakra-petch",
+    "weight": 700
+  },
+  {
+    "id": "orbitron",
+    "family": "Orbitron",
+    "category": "Gaming",
+    "package": "@fontsource/orbitron",
+    "weight": 900
+  },
+  {
+    "id": "exo-2",
+    "family": "Exo 2",
+    "category": "Gaming",
+    "package": "@fontsource/exo-2",
+    "weight": 900
+  },
+  {
+    "id": "russo-one",
+    "family": "Russo One",
+    "category": "Gaming",
+    "package": "@fontsource/russo-one",
+    "weight": 400
+  },
+  {
+    "id": "press-start-2p",
+    "family": "Press Start 2P",
+    "category": "Pixel and mono",
+    "package": "@fontsource/press-start-2p",
+    "weight": 400
+  },
+  {
+    "id": "vt323",
+    "family": "VT323",
+    "category": "Pixel and mono",
+    "package": "@fontsource/vt323",
+    "weight": 400
+  },
+  {
+    "id": "silkscreen",
+    "family": "Silkscreen",
+    "category": "Pixel and mono",
+    "package": "@fontsource/silkscreen",
+    "weight": 700
+  },
+  {
+    "id": "jetbrains-mono",
+    "family": "JetBrains Mono",
+    "category": "Pixel and mono",
+    "package": "@fontsource/jetbrains-mono",
+    "weight": 800
+  },
+  {
+    "id": "space-mono",
+    "family": "Space Mono",
+    "category": "Pixel and mono",
+    "package": "@fontsource/space-mono",
+    "weight": 700
+  },
+  {
+    "id": "permanent-marker",
+    "family": "Permanent Marker",
+    "category": "Handwritten and serif",
+    "package": "@fontsource/permanent-marker",
+    "weight": 400
+  },
+  {
+    "id": "caveat",
+    "family": "Caveat",
+    "category": "Handwritten and serif",
+    "package": "@fontsource/caveat",
+    "weight": 700
+  },
+  {
+    "id": "pacifico",
+    "family": "Pacifico",
+    "category": "Handwritten and serif",
+    "package": "@fontsource/pacifico",
+    "weight": 400
+  },
+  {
+    "id": "playfair-display",
+    "family": "Playfair Display",
+    "category": "Handwritten and serif",
+    "package": "@fontsource/playfair-display",
+    "weight": 900
+  },
+  {
+    "id": "dm-serif-display",
+    "family": "DM Serif Display",
+    "category": "Handwritten and serif",
+    "package": "@fontsource/dm-serif-display",
+    "weight": 400
+  }
+]

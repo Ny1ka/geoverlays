@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "geoguessr-rank-overlay",
+  "main": "src/server/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "html_handling": "auto-trailing-slash", "not_found_handling": "none" },
+  "d1_databases": [{ "binding": "DB", "database_name": "overlays", "database_id": "f554e956-57f6-46f8-9f5e-d13b70723c98", "migrations_dir": "migrations" }],
+  "kv_namespaces": [{ "binding": "FONTS", "id": "4bf9655b8ba84ac89b3bad87931cbe37" }],
+  "ratelimits": [
+    { "name": "CREATE_LIMIT", "namespace_id": "4101", "simple": { "limit": 10, "period": 60 } },
+    { "name": "FONT_LIMIT", "namespace_id": "4102", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "order": 0,
+    "divisionId": "bronzeIV",
+    "name": "Bronze IV",
+    "file": "prototype/assets/ranks/bronze_iv.png",
+    "color": "#DDA57D",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/421595377893a4c190f39a8660b7b76da37fe027fb3e35376d7efeba48e3ed1c.webp"
+  },
+  {
+    "order": 1,
+    "divisionId": "bronzeIII",
+    "name": "Bronze III",
+    "file": "prototype/assets/ranks/bronze_iii.png",
+    "color": "#DDA57D",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/848cc145c55a5f926ff68bf29be1f5db0c87d4c1ebe42e31c7ca4e392d602458.webp"
+  },
+  {
+    "order": 2,
+    "divisionId": "bronzeII",
+    "name": "Bronze II",
+    "file": "prototype/assets/ranks/bronze_ii.png",
+    "color": "#DDA57D",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/f6379d4b1074140460d3b729e00fb568a3c50f6401508e28029e8ef0f5ab12a4.webp"
+  },
+  {
+    "order": 3,
+    "divisionId": "bronzeI",
+    "name": "Bronze I",
+    "file": "prototype/assets/ranks/bronze_i.png",
+    "color": "#DDA57D",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/e386979bd9d87e454781220951ef0c182b19cc76e3cd41b4dcd22e8b44a896dd.webp"
+  },
+  {
+    "order": 4,
+    "divisionId": "silverIV",
+    "name": "Silver IV",
+    "file": "prototype/assets/ranks/silver_iv.png",
+    "color": "#D3DADE",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/d5c0fd5b795e589f97f822f34e75a0d3ab339ad6f2430e7c9dd83ec627e14694.webp"
+  },
+  {
+    "order": 5,
+    "divisionId": "silverIII",
+    "name": "Silver III",
+    "file": "prototype/assets/ranks/silver_iii.png",
+    "color": "#D3DADE",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/b30a16e8dfc57a222e2c1f461a62cf20ad9505bd0b47eeccd88d2184d2168c1c.webp"
+  },
+  {
+    "order": 6,
+    "divisionId": "silverII",
+    "name": "Silver II",
+    "file": "prototype/assets/ranks/silver_ii.png",
+    "color": "#D3DADE",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/8c660290afd1a08b8d63d4629be29cd65eb984d07eb2deead07ddb2957e51b84.webp"
+  },
+  {
+    "order": 7,
+    "divisionId": "silverI",
+    "name": "Silver I",
+    "file": "prototype/assets/ranks/silver_i.png",
+    "color": "#D3DADE",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/4e29971b025117f733fda494bff2e38c4e6540cced91edf16575f77b47911b9e.webp"
+  },
+  {
+    "order": 8,
+    "divisionId": "goldIV",
+    "name": "Gold IV",
+    "file": "prototype/assets/ranks/gold_iv.png",
+    "color": "#F9C65B",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/a3aff4089c2cf0b475084b1ca285114df2b705d2958b8267f3dd4ce5a59d26f4.webp"
+  },
+  {
+    "order": 9,
+    "divisionId": "goldIII",
+    "name": "Gold III",
+    "file": "prototype/assets/ranks/gold_iii.png",
+    "color": "#F9C65B",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/9c182fae8b17fa391937421a2815c725e5f6e8e9d7508a0be9b6f01a59528228.webp"
+  },
+  {
+    "order": 10,
+    "divisionId": "goldII",
+    "name": "Gold II",
+    "file": "prototype/assets/ranks/gold_ii.png",
+    "color": "#F9C65B",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/c7b088d03c1c57d469bf9440fc409d38025bbc0e1bcb0e276731f7a8b96a9f95.webp"
+  },
+  {
+    "order": 11,
+    "divisionId": "goldI",
+    "name": "Gold I",
+    "file": "prototype/assets/ranks/gold_i.png",
+    "color": "#F9C65B",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/95f66c2e4e16230236e465a0606e9d493270a000ec2b8f23b102c83e49a84416.webp"
+  },
+  {
+    "order": 12,
+    "divisionId": "masterIV",
+    "name": "Master IV",
+    "file": "prototype/assets/ranks/master_iv.png",
+    "color": "#FF6B86",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/ff92f8ab317910017283e5b22e69d96f6b4158833d67a179f7d8645e6d08d4ad.webp"
+  },
+  {
+    "order": 13,
+    "divisionId": "masterIII",
+    "name": "Master III",
+    "file": "prototype/assets/ranks/master_iii.png",
+    "color": "#FF6B86",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/9bfc766077dbc20712854359f6118f9b09b9457017ee9db1ab5a323d46405020.webp"
+  },
+  {
+    "order": 14,
+    "divisionId": "masterII",
+    "name": "Master II",
+    "file": "prototype/assets/ranks/master_ii.png",
+    "color": "#FF6B86",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/b8a68e2507f183e6a47768118f7a09dff92ca0250f772a2a4fb83e2d55179c3a.webp"
+  },
+  {
+    "order": 15,
+    "divisionId": "masterI",
+    "name": "Master I",
+    "file": "prototype/assets/ranks/master_i.png",
+    "color": "#FF6B86",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/4d0cf8cd61f5b1f4646c03781f1a8b8eada8c81894279af7531311a6fd06bd1c.webp"
+  },
+  {
+    "order": 16,
+    "divisionId": "champion",
+    "name": "Champion",
+    "file": "prototype/assets/ranks/champion.png",
+    "color": "#3DB4FF",
+    "originalUrl": "https://www.geoguessr.com/images/plain/media/sha256/bc6ce964a05d787acff538418714bc154e4aa36ff8e5d46de75e3cc96b413219.webp"
+  }
+]

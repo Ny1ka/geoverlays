@@ -1,0 +1,30 @@
+{
+  "name": "geoguessr-rank-overlay",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.13.2",
+    "@cloudflare/workers-types": "^5.20261227.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "4.1",
+    "wrangler": "^4.177.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && vite build",
+    "dev": "npm run build && npm run db:local && wrangler dev",
+    "db:local": "wrangler d1 migrations apply DB --local",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.server.json",
+    "test:server": "vitest run --config vitest.server.config.ts",
+    "test:client": "vitest run --config vitest.client.config.ts",
+    "test": "npm run typecheck && npm run test:server && npm run test:client",
+    "deploy": "npm run build && wrangler deploy && wrangler d1 migrations apply DB --remote"
+  },
+  "homepage": "https://geoguessr-rank-overlay.geoguessr-rank-overlay.workers.dev",
+  "description": "GeoGuessr rank overlay for OBS and Streamlabs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ny1ka/geoverlays.git"
+  }
+}
