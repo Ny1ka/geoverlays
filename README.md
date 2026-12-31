@@ -62,6 +62,16 @@ The rating, border and glow take the color of your rank.
 
 If GeoGuessr has no current rank for you, you can pick one by hand. If it shows your division but not your rating, the card leaves the rating out.
 
+## Animations
+
+Stats move to their new values over about a second:
+
+- **Rating, session change and win/loss** count up or down.
+- **Last five games** slide along as the new result comes in.
+- **Rank changes** swap the icon and name and blend to the new color. Ranking up adds a glow and a shine across the card.
+
+To see them, click **Test a win** or **Test a loss** on the setup page, or change **Preview rank**. If your computer is set to reduce motion (on Windows, **Animation effects** turned off), stats change without moving.
+
 ## Background
 
 Any amount from 0% to 100%.

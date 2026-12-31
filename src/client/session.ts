@@ -55,6 +55,22 @@ export function updateSession(saved: Session | null, sessionId: string, snapshot
   };
 }
 
+export function countNewGames(previous: Session | null, next: Session) {
+  if (!previous) return 0;
+  const previousGames = JSON.stringify(previous.recentGames);
+  const nextGames = JSON.stringify(next.recentGames);
+  if (previous.sessionId === next.sessionId && !previous.listIsAhead) {
+    const newGames = next.games - previous.games;
+    if (newGames > 0) return Math.min(5, newGames);
+    if (previousGames !== JSON.stringify(previous.latestGames)) return 0;
+  }
+  if (previousGames === nextGames) return 0;
+  for (let count = 1; count < next.recentGames.length; count += 1) {
+    if (JSON.stringify([...previous.recentGames, ...next.recentGames.slice(-count)].slice(-5)) === nextGames) return count;
+  }
+  return next.recentGames.length;
+}
+
 export function sessionStats(session: Session, rank: Rank | null) {
   const games = Math.max(0, session.games - session.startGames);
   const wins = Math.min(games, Math.max(0, session.wins - session.startWins));

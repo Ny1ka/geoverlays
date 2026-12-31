@@ -1,8 +1,9 @@
-import type { OverlayState } from '../shared/types';
+import type { OverlayState, Rank } from '../shared/types';
+import { animateCard, rankRose } from './animate';
 import { FULL_SIZES } from './cards';
 import { drawCard } from './compose';
 import { applyFont } from './fonts';
-import { sessionStats, updateSession, type Session } from './session';
+import { countNewGames, sessionStats, updateSession, type Session } from './session';
 
 const FOUR_HOURS = 4 * 60 * 60 * 1000;
 const overlayId = new URLSearchParams(location.search).get('id') ?? '';
@@ -14,6 +15,9 @@ const openedAt = Date.now();
 let layout: OverlayState['settings']['layout'] = 'halo';
 let session: Session | null = null;
 let drawnCard = '';
+let drawnPlayer: OverlayState['player'] | null = null;
+let drawnSessionId = '';
+let drawnRank: Rank | null = null;
 let drawnFont = 'library:geist';
 let failures = 0;
 
@@ -58,18 +62,21 @@ async function showState(state: OverlayState, isLive: boolean) {
     await Promise.race([picture.decode().catch(() => {}), new Promise((resolve) => setTimeout(resolve, 5000))]);
   }
 
-  const hasNewGame = drawnCard !== '' && layout === settings.layout && previousSession?.sessionId === nextSession.sessionId && nextSession.games > previousSession.games;
+  const isSamePlayer = drawnPlayer?.name === player.name && (drawnSessionId === state.sessionId || (drawnPlayer.avatarUrl === player.avatarUrl && drawnPlayer.countryCode === player.countryCode));
+  const isSameCard = isSamePlayer && layout === settings.layout;
+  const draw = () => drawCard(overlay, settings, profile, rank, stats);
+  const newGames = countNewGames(previousSession, nextSession);
+  const rose = rankRose(drawnRank, rank);
   layout = settings.layout;
-  drawCard(overlay, settings, profile, rank, stats);
   drawnCard = nextCard;
-  fitToSource();
-
-  if (hasNewGame && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const timing = { duration: 400, easing: 'ease-out' };
-    overlay.querySelector('.halo .ring > svg')?.animate([{ transform: 'rotate(72deg)' }, { transform: 'rotate(0deg)' }], timing);
-    overlay.querySelector('.climb .graph svg')?.animate([{ clipPath: `inset(-20px ${5 + 90 / stats.recentGames.length}% -20px -20px)` }, { clipPath: 'inset(-20px -20px -20px -20px)' }], timing);
-    overlay.querySelector('.climb .dot.latest')?.animate([{ opacity: 0 }, { opacity: 0, offset: 0.6 }, { opacity: 1 }], timing);
-    overlay.querySelector('.classic .pill.latest')?.animate([{ transform: 'scaleX(0)', transformOrigin: 'left' }, { transform: 'scaleX(1)', transformOrigin: 'left' }], timing);
+  drawnPlayer = player;
+  drawnSessionId = state.sessionId;
+  drawnRank = rank;
+  if (isSameCard) {
+    animateCard(overlay, draw, { newGames, rose, onFrame: fitToSource });
+  } else {
+    draw();
+    fitToSource();
   }
 }
 

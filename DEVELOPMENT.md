@@ -46,6 +46,7 @@ Rank icons and avatars are GeoGuessr's artwork. Ask GeoGuessr for permission fir
 | `src/client/setup.ts` | Setup page |
 | `src/client/overlay.ts` | The page OBS loads |
 | `src/client/session.ts` | Session change, win/loss and last five games |
+| `src/client/animate.ts` | Motion when stats change, on the overlay and in the setup preview |
 | `src/server/` | API, GeoGuessr reading, fonts |
 | `src/shared/types.ts` | Data shapes used by both sides |
 | `reference/` | Original prototype and screenshots |
@@ -55,3 +56,4 @@ Rank icons and avatars are GeoGuessr's artwork. Ask GeoGuessr for permission fir
 - The rank helper (section 10) isn't built. Players without a public rank can pick one by hand.
 - GeoGuessr data is cached in the database, so the last good stats survive an outage.
 - If GeoGuessr gives a division but no rating, the card shows the rank and leaves out the rating and session change.
+- Every stat animates when it changes, over about a second, not just the last five games.

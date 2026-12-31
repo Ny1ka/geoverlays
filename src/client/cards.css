@@ -8,6 +8,7 @@
 .card {
   --win: #4FE0A0;
   --loss: #FF7A66;
+  position: relative;
   box-sizing: border-box;
   display: inline-flex;
   color: #FFFFFF;
@@ -27,6 +28,8 @@
 .card .tier, .card .rating, .card .ring-rating { color: var(--tier); }
 .card .record { color: #D3D9E3; font-weight: var(--overlay-weight-soft, 700); }
 .card .name { max-width: 240px; overflow: clip; overflow-clip-margin: 14px; text-overflow: ellipsis; }
+
+.card .shine { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(105deg, transparent 42%, rgba(255, 255, 255, 0.32) 50%, transparent 58%) 100% 0 / 300% 100% no-repeat; pointer-events: none; }
 
 .avatar { position: relative; flex: none; overflow: hidden; border-radius: 50%; background: #DAD8EE; }
 .avatar img { position: absolute; display: block; width: 100%; }

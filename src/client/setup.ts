@@ -1,5 +1,6 @@
 import { RANK_NAMES } from '../shared/ranks';
 import { DEFAULT_SETTINGS, MAX_FONT_BYTES, MAX_FONTS_PER_OVERLAY, MAX_MANUAL_RATING, type CreatedOverlay, type ErrorCode, type FontChoice, type ImportedFont, type Layout, type OwnerOverlay, type Rank, type Settings, type ShowKey } from '../shared/types';
+import { animateCard, rankRose } from './animate';
 import { CANVAS_SCALES, escapeHtml, FULL_SIZES, SAMPLE_PLAYER, SHOW_OPTIONS } from './cards';
 import { drawCard, type CardStats } from './compose';
 import { applyFont, fontFile, LIBRARY_FONTS } from './fonts';
@@ -74,16 +75,20 @@ function errorText(error: unknown) {
   return ERROR_TEXT[(error as Error).message as ErrorCode] ?? ERROR_TEXT.server_error;
 }
 
-function drawPreview() {
-  const profile = overlay?.player ?? SAMPLE_PLAYER;
-  drawCard(preview, settings, profile, previewRank, previewStats);
+function fitPreview() {
   preview.style.zoom = '1';
   const regularZoom = matchMedia('(max-width: 700px)').matches ? 0.85 : 1.6;
   preview.style.zoom = String(Math.min(regularZoom, (preview.parentElement!.clientWidth - 32) / preview.offsetWidth));
 }
 
-function update() {
-  drawPreview();
+function drawPreview() {
+  drawCard(preview, settings, overlay?.player ?? SAMPLE_PLAYER, previewRank, previewStats);
+  fitPreview();
+}
+
+function update(motion?: { newGames: number; rose: boolean }) {
+  if (motion) animateCard(preview, () => drawCard(preview, settings, overlay?.player ?? SAMPLE_PLAYER, previewRank, previewStats), { ...motion, onFrame: fitPreview });
+  else drawPreview();
   const background = Math.round(settings.background * 100);
   const textSize = Math.round(settings.textSize * 100);
   element('background-text').textContent = `${background}%`;
@@ -382,8 +387,9 @@ importConfirm.addEventListener('click', async () => {
 
 rankSelect.addEventListener('change', () => {
   const index = RANK_NAMES.indexOf(rankSelect.value);
+  const previousRank = previewRank;
   previewRank = index < 0 ? null : { rankName: rankSelect.value, rating: SAMPLE_RATINGS[index] };
-  update();
+  update({ newGames: 0, rose: rankRose(previousRank, previewRank) });
 });
 document.querySelector('.testing')!.addEventListener('click', (event) => {
   const game = (event.target as HTMLElement).dataset.game;
@@ -402,7 +408,7 @@ document.querySelector('.testing')!.addEventListener('click', (event) => {
       recentGames: [...previewStats.recentGames, won].slice(-5),
     };
   }
-  update();
+  update({ newGames: game === 'reset' ? 0 : 1, rose: false });
 });
 
 const sizesDialog = element<HTMLDialogElement>('sizes');
